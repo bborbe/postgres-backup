@@ -8,6 +8,54 @@ Please choose versions by [Semantic Versioning](http://semver.org/).
 * MINOR version when you add functionality in a backwards-compatible manner, and
 * PATCH version when you make backwards-compatible bug fixes.
 
+## v1.9.12
+
+- chore: remove stale vulnerability ignore IDs that no longer apply (govulncheck, trivy)
+- fix: install Trivy from a pinned, checksum-verified release tarball instead of the apt-repo route that needed the removed `apt-key` helper
+
+## v1.9.11
+
+- chore: update Go to 1.27.4 and github.com/bborbe/run to v1.11.11, github.com/bborbe/service to v1.11.3, github.com/bborbe/time to v1.27.28
+
+## v1.9.10
+
+- chore: update github.com/bborbe/time to v1.27.26, github.com/onsi/ginkgo/v2 to v2.34.0
+
+## v1.9.9
+
+- chore: update github.com/bborbe/run to v1.11.10
+
+## v1.9.8
+
+- chore: update github.com/bborbe/errors to v1.6.6, github.com/bborbe/run to v1.11.9, github.com/bborbe/sentry to v1.10.7, github.com/bborbe/service to v1.11.2, github.com/bborbe/time to v1.27.25
+
+## v1.9.7
+
+- chore: bump golang.org/x/net to v0.62.0 (CVE-2026-97045)
+
+## v1.9.6
+
+- chore: update github.com/bborbe/service to v1.11.1, github.com/bborbe/time to v1.27.18
+
+## v1.9.5
+
+- chore: update Go to 1.27.3 and github.com/bborbe/sentry to v1.10.5
+
+## v1.9.4
+
+- chore: update github.com/bborbe/service to v1.11.0, github.com/bborbe/time to v1.27.17
+
+## v1.9.3
+
+- chore: update github.com/bborbe/errors to v1.6.3, github.com/bborbe/run to v1.11.2, github.com/bborbe/sentry to v1.10.4, github.com/bborbe/service to v1.10.16, github.com/bborbe/time to v1.27.16, github.com/onsi/ginkgo/v2 to v2.33.1, github.com/onsi/gomega to v1.44.0
+
+## v1.9.2
+
+- fix: bump `osv-scanner` to v2.6.0 so the Linux vulnerability gates stop failing. v2.3.1 pins `golang.org/x/tools` v0.38.0, whose SSA builder aborts with `unexpected expr: *ast.KeyValueExpr` on the promoted-field composite-literal key Go 1.27 permits in the Linux stdlib, so a repo on the old pin passes locally on darwin and fails only in Linux CI. Where `golang.org/x/net` is older than v0.60.0 it is raised to v0.60.0, clearing `GO-2026-6603/6610/6611/6612/6617`, which fail both `vulncheck` and `trivy`.
+## v1.9.1
+
+- chore: update Go to 1.27.2 and github.com/bborbe/run to v1.11.0, github.com/bborbe/sentry to v1.10.2, github.com/bborbe/service to v1.10.14, github.com/prometheus/client_golang to v1.25.0
+
 ## v1.9.0
 
 - feat: add .reviewignore for the PR size gate
