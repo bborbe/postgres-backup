@@ -1,0 +1,9 @@
+# Paths the PR reviewer skips — excluded from the MAX_ADDITIONS /
+# MAX_CHANGED_FILES size gate and from the reviewer's context.
+# See github-pr-watcher README § `.reviewignore`.
+
+# Generated dependency tree — derived from go.mod/go.sum by `go mod vendor`,
+# never hand-edited. Every go-updater bump rewrites it wholesale, which parks
+# a three-file change as an oversized PR. The reviewable delta is go.mod,
+# go.sum and CHANGELOG.md.
+vendor/
