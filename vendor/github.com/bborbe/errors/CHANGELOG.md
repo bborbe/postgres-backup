@@ -9,6 +9,38 @@ Please choose versions by [Semantic Versioning](http://semver.org/).
 * PATCH version when you make backwards-compatible bug fixes.
 
 
+## v1.7.1
+
+- chore: remove stale vulnerability ignore IDs that no longer apply
+
+## v1.7.0
+
+- feat: add a `check-task-link` gate that fails a PR whose body carries no `Task: <task_identifier>` line, and install a pinned, checksum-verified Trivy release so `test` stops failing on the retired keyring helper
+
+## v1.6.7
+
+- chore: update Go to 1.27.4
+
+## v1.6.6
+
+- chore: bump golang.org/x/net to v0.62.0 (CVE-2026-97045)
+
+## v1.6.5
+
+- chore: update github.com/onsi/ginkgo/v2 to v2.33.1, github.com/onsi/gomega to v1.44.0
+
+## v1.6.4
+
+- chore: update Go to 1.27.3
+
+## v1.6.3
+
+- fix: bump `osv-scanner` to v2.6.0 and `golang.org/x/net` to v0.60.0 so the Linux vulnerability gates stop failing. v2.3.1 pins `golang.org/x/tools` v0.38.0, whose SSA builder aborts with `unexpected expr: *ast.KeyValueExpr` on the promoted-field composite-literal key Go 1.27 permits in the Linux stdlib, so a repo on the old pin passes locally on darwin and fails only in Linux CI. `x/net` v0.58.0 carries `GO-2026-6603/6610/6611/6612/6617`, which fail both `vulncheck` and `trivy`.
+
+## v1.6.2
+
+- chore: update Go to 1.27.2
+
 ## v1.6.1
 
 - chore: update Go to 1.27.1

@@ -8,6 +8,71 @@ Please choose versions by [Semantic Versioning](http://semver.org/).
 * MINOR version when you add functionality in a backwards-compatible manner, and
 * PATCH version when you make backwards-compatible bug fixes.
 
+## v1.27.30
+
+- chore: update github.com/bborbe/collection to v1.21.9, github.com/bborbe/errors to v1.7.1, github.com/bborbe/parse to v1.12.8, github.com/bborbe/validation to v1.5.12
+
+## v1.27.29
+
+- chore: remove 5 stale vulnerability ignores (withdrawn advisory, module absent from go.mod, or version outside the affected range)
+- chore: install Trivy from a pinned release tarball in CI so the job no longer depends on the retired apt-key helper
+
+## v1.27.28
+
+- chore: update Go to 1.27.4 and github.com/bborbe/parse to v1.12.6
+
+## v1.27.27
+
+- chore: update github.com/bborbe/collection to v1.21.6, github.com/bborbe/validation to v1.5.9, github.com/onsi/ginkgo/v2 to v2.34.0
+
+## v1.27.26
+
+- chore: restate the do-not-merge contract in the gate workflow
+
+## v1.27.25
+
+- chore: update github.com/bborbe/collection to v1.21.5, github.com/bborbe/errors to v1.6.6, github.com/bborbe/parse to v1.12.5, github.com/bborbe/validation to v1.5.7
+
+## v1.27.24
+
+- chore: update go module dependencies
+
+## v1.27.23
+
+- chore: update go module dependencies
+
+## v1.27.22
+
+- chore: update go module dependencies
+
+## v1.27.21
+
+- chore: update go module dependencies
+
+## v1.27.20
+
+- chore: update go module dependencies
+
+## v1.27.19
+
+- chore: update github.com/bborbe/collection to v1.21.4, github.com/bborbe/errors to v1.6.5, github.com/bborbe/validation to v1.5.6
+
+## v1.27.18
+
+- chore: update Go to 1.27.3 and github.com/bborbe/collection to v1.21.3, github.com/bborbe/parse to v1.12.4
+
+## v1.27.17
+
+- chore: update github.com/bborbe/collection to v1.21.2, github.com/bborbe/errors to v1.6.3, github.com/bborbe/parse to v1.12.3, github.com/bborbe/validation to v1.5.5, github.com/onsi/ginkgo/v2 to v2.33.1
+
+## v1.27.16
+
+- fix: bump `osv-scanner` to v2.6.0 and `golang.org/x/net` to v0.60.0 so the Linux vulnerability gates stop failing. v2.3.1 pins `golang.org/x/tools` v0.38.0, whose SSA builder aborts with `unexpected expr: *ast.KeyValueExpr` on the promoted-field composite-literal key Go 1.27 permits in the Linux stdlib, so a repo on the old pin passes locally on darwin and fails only in Linux CI. `x/net` v0.58.0 carries `GO-2026-6603/6610/6611/6612/6617`, which fail both `vulncheck` and `trivy`.
+
+## v1.27.15
+
+- chore: update Go to 1.27.2 and github.com/bborbe/collection to v1.21.0, github.com/bborbe/errors to v1.6.1, github.com/bborbe/parse to v1.12.0, github.com/bborbe/validation to v1.5.2, github.com/onsi/gomega to v1.44.0
+
 ## v1.27.14
 
 - chore: update Go to 1.27.1 and github.com/bborbe/parse to v1.11.2, github.com/bborbe/validation to v1.5.0

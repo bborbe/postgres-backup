@@ -3,35 +3,35 @@
 github.com/Masterminds/semver/v3
 # github.com/bborbe/assert v0.0.0-20181116222016-22a6c6341415
 ## explicit
-# github.com/bborbe/collection v1.21.0
-## explicit; go 1.27.1
+# github.com/bborbe/collection v1.21.9
+## explicit; go 1.27.4
 github.com/bborbe/collection
-# github.com/bborbe/cron v1.9.0
-## explicit; go 1.27.1
+# github.com/bborbe/cron v1.9.12
+## explicit; go 1.27.4
 github.com/bborbe/cron
-# github.com/bborbe/errors v1.6.1
-## explicit; go 1.27.1
+# github.com/bborbe/errors v1.7.1
+## explicit; go 1.27.4
 github.com/bborbe/errors
 # github.com/bborbe/io v0.0.0-20180829202151-54b762caaee8
 ## explicit
 github.com/bborbe/io/util
-# github.com/bborbe/lock v1.0.6
-## explicit; go 1.27.1
+# github.com/bborbe/lock v1.1.1
+## explicit; go 1.27.4
 github.com/bborbe/lock
-# github.com/bborbe/math v1.4.11
-## explicit; go 1.27.1
+# github.com/bborbe/math v1.4.22
+## explicit; go 1.27.4
 github.com/bborbe/math
-# github.com/bborbe/parse v1.12.0
-## explicit; go 1.27.1
+# github.com/bborbe/parse v1.12.9
+## explicit; go 1.27.4
 github.com/bborbe/parse
-# github.com/bborbe/run v1.11.0
-## explicit; go 1.27.1
+# github.com/bborbe/run v1.13.0
+## explicit; go 1.27.4
 github.com/bborbe/run
-# github.com/bborbe/time v1.27.14
-## explicit; go 1.27.1
+# github.com/bborbe/time v1.27.30
+## explicit; go 1.27.4
 github.com/bborbe/time
-# github.com/bborbe/validation v1.5.2
-## explicit; go 1.27.1
+# github.com/bborbe/validation v1.5.12
+## explicit; go 1.27.4
 github.com/bborbe/validation
 # github.com/beorn7/perks v1.0.1
 ## explicit; go 1.11
@@ -73,8 +73,8 @@ github.com/google/go-cmp/cmp/internal/diff
 github.com/google/go-cmp/cmp/internal/flags
 github.com/google/go-cmp/cmp/internal/function
 github.com/google/go-cmp/cmp/internal/value
-# github.com/google/pprof v0.0.0-20260903180319-d6c3cb2f37ec
-## explicit; go 1.25.0
+# github.com/google/pprof v0.0.0-20261110164715-8bb1ee682bd8
+## explicit; go 1.26.0
 github.com/google/pprof/profile
 # github.com/inconshreveable/mousetrap v1.1.0
 ## explicit; go 1.18
@@ -82,7 +82,7 @@ github.com/inconshreveable/mousetrap
 # github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822
 ## explicit
 github.com/munnerz/goautoneg
-# github.com/onsi/ginkgo/v2 v2.32.1
+# github.com/onsi/ginkgo/v2 v2.34.0
 ## explicit; go 1.25.0
 github.com/onsi/ginkgo/v2
 github.com/onsi/ginkgo/v2/config
@@ -106,7 +106,7 @@ github.com/onsi/ginkgo/v2/internal/reporters
 github.com/onsi/ginkgo/v2/internal/testingtproxy
 github.com/onsi/ginkgo/v2/reporters
 github.com/onsi/ginkgo/v2/types
-# github.com/onsi/gomega v1.43.0
+# github.com/onsi/gomega v1.44.0
 ## explicit; go 1.25.0
 github.com/onsi/gomega
 github.com/onsi/gomega/format
@@ -121,6 +121,9 @@ github.com/onsi/gomega/matchers/support/goraph/edge
 github.com/onsi/gomega/matchers/support/goraph/node
 github.com/onsi/gomega/matchers/support/goraph/util
 github.com/onsi/gomega/types
+# github.com/pandatix/go-abnf v0.5.5
+## explicit; go 1.26.0
+github.com/pandatix/go-abnf
 # github.com/pkg/errors v0.9.1
 ## explicit
 github.com/pkg/errors
@@ -131,12 +134,12 @@ github.com/prometheus/client_golang/prometheus/internal
 # github.com/prometheus/client_model v0.6.3
 ## explicit; go 1.23
 github.com/prometheus/client_model/go
-# github.com/prometheus/common v0.72.0
+# github.com/prometheus/common v0.74.0
 ## explicit; go 1.26.0
 github.com/prometheus/common/expfmt
 github.com/prometheus/common/model
-# github.com/prometheus/procfs v0.22.0
-## explicit; go 1.25.0
+# github.com/prometheus/procfs v0.23.0
+## explicit; go 1.26.0
 github.com/prometheus/procfs
 github.com/prometheus/procfs/internal/fs
 github.com/prometheus/procfs/internal/parsers
@@ -146,29 +149,29 @@ github.com/robfig/cron/v3
 # github.com/spf13/cobra v1.10.2
 ## explicit; go 1.15
 github.com/spf13/cobra
-# github.com/spf13/pflag v1.0.10
+# github.com/spf13/pflag v1.1.0
 ## explicit; go 1.12
 github.com/spf13/pflag
-# go.yaml.in/yaml/v3 v3.0.5
+# go.yaml.in/yaml/v3 v3.0.6
 ## explicit; go 1.16
 go.yaml.in/yaml/v3
-# golang.org/x/mod v0.41.0
+# golang.org/x/mod v0.43.0
 ## explicit; go 1.26.0
 golang.org/x/mod/semver
-# golang.org/x/net v0.59.0
+# golang.org/x/net v0.63.0
 ## explicit; go 1.26.0
 golang.org/x/net/html
 golang.org/x/net/html/atom
 golang.org/x/net/html/charset
-# golang.org/x/sync v0.23.0
+# golang.org/x/sync v0.25.0
 ## explicit; go 1.26.0
 golang.org/x/sync/errgroup
-# golang.org/x/sys v0.48.0
+# golang.org/x/sys v0.50.0
 ## explicit; go 1.26.0
 golang.org/x/sys/execabs
 golang.org/x/sys/unix
 golang.org/x/sys/windows
-# golang.org/x/text v0.42.0
+# golang.org/x/text v0.44.0
 ## explicit; go 1.26.0
 golang.org/x/text/cases
 golang.org/x/text/encoding
@@ -190,15 +193,14 @@ golang.org/x/text/language
 golang.org/x/text/runes
 golang.org/x/text/transform
 golang.org/x/text/unicode/norm
-# golang.org/x/tools v0.49.0
-## explicit; go 1.25.0
+# golang.org/x/tools v0.52.0
+## explicit; go 1.26.0
 golang.org/x/tools/cover
 golang.org/x/tools/go/ast/edge
 golang.org/x/tools/go/ast/inspector
 golang.org/x/tools/go/gcexportdata
 golang.org/x/tools/go/packages
 golang.org/x/tools/go/types/objectpath
-golang.org/x/tools/internal/aliases
 golang.org/x/tools/internal/event
 golang.org/x/tools/internal/event/core
 golang.org/x/tools/internal/event/keys
