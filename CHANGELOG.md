@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- chore: update github.com/bborbe/cron to v1.9.12, github.com/bborbe/errors to v1.7.1, github.com/bborbe/lock to v1.1.1, github.com/bborbe/run to v1.13.0, github.com/bborbe/time to v1.27.30, github.com/onsi/ginkgo/v2 to v2.34.0, github.com/onsi/gomega to v1.44.0
+
 ## 2.2.0
 
 - feat: add a `check-task-link` gate that fails a PR whose body carries no `Task: <task_identifier>` line
