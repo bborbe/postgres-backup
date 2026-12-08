@@ -3,13 +3,13 @@
 github.com/Masterminds/semver/v3
 # github.com/bborbe/assert v0.0.0-20181116222016-22a6c6341415
 ## explicit
-# github.com/bborbe/collection v1.21.9
+# github.com/bborbe/collection v1.21.10
 ## explicit; go 1.27.4
 github.com/bborbe/collection
-# github.com/bborbe/cron v1.9.12
+# github.com/bborbe/cron v1.9.13
 ## explicit; go 1.27.4
 github.com/bborbe/cron
-# github.com/bborbe/errors v1.7.1
+# github.com/bborbe/errors v1.7.2
 ## explicit; go 1.27.4
 github.com/bborbe/errors
 # github.com/bborbe/io v0.0.0-20180829202151-54b762caaee8
@@ -21,16 +21,16 @@ github.com/bborbe/lock
 # github.com/bborbe/math v1.4.22
 ## explicit; go 1.27.4
 github.com/bborbe/math
-# github.com/bborbe/parse v1.12.9
+# github.com/bborbe/parse v1.12.10
 ## explicit; go 1.27.4
 github.com/bborbe/parse
-# github.com/bborbe/run v1.13.0
+# github.com/bborbe/run v1.13.1
 ## explicit; go 1.27.4
 github.com/bborbe/run
-# github.com/bborbe/time v1.27.30
+# github.com/bborbe/time v1.27.31
 ## explicit; go 1.27.4
 github.com/bborbe/time
-# github.com/bborbe/validation v1.5.12
+# github.com/bborbe/validation v1.5.13
 ## explicit; go 1.27.4
 github.com/bborbe/validation
 # github.com/beorn7/perks v1.0.1
@@ -73,7 +73,7 @@ github.com/google/go-cmp/cmp/internal/diff
 github.com/google/go-cmp/cmp/internal/flags
 github.com/google/go-cmp/cmp/internal/function
 github.com/google/go-cmp/cmp/internal/value
-# github.com/google/pprof v0.0.0-20261110164715-8bb1ee682bd8
+# github.com/google/pprof v0.0.0-20261118010117-084b33a85f63
 ## explicit; go 1.26.0
 github.com/google/pprof/profile
 # github.com/inconshreveable/mousetrap v1.1.0
@@ -82,7 +82,7 @@ github.com/inconshreveable/mousetrap
 # github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822
 ## explicit
 github.com/munnerz/goautoneg
-# github.com/onsi/ginkgo/v2 v2.34.0
+# github.com/onsi/ginkgo/v2 v2.35.0
 ## explicit; go 1.25.0
 github.com/onsi/ginkgo/v2
 github.com/onsi/ginkgo/v2/config
@@ -193,7 +193,7 @@ golang.org/x/text/language
 golang.org/x/text/runes
 golang.org/x/text/transform
 golang.org/x/text/unicode/norm
-# golang.org/x/tools v0.52.0
+# golang.org/x/tools v0.53.0
 ## explicit; go 1.26.0
 golang.org/x/tools/cover
 golang.org/x/tools/go/ast/edge
