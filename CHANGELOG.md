@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
-- - chore: point tools.env at the new coding templates folder
+- chore: point tools.env at the new coding templates folder
 
 ## 2.2.2
 
