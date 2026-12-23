@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- chore: point tools.env at the new coding templates folder
+
 ## 2.2.2
 
 - chore: update Go to 1.27.5 and github.com/bborbe/cron to v1.9.13, github.com/bborbe/errors to v1.7.2, github.com/bborbe/run to v1.13.1, github.com/bborbe/time to v1.27.31, github.com/onsi/ginkgo/v2 to v2.35.0
