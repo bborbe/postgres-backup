@@ -8,6 +8,18 @@ Please choose versions by [Semantic Versioning](http://semver.org/).
 * MINOR version when you add functionality in a backwards-compatible manner, and
 * PATCH version when you make backwards-compatible bug fixes.
 
+## v1.5.16
+
+- chore: update github.com/bborbe/errors to v1.7.5
+
+## v1.5.15
+
+- chore: update github.com/bborbe/errors to v1.7.3
+
+## v1.5.14
+
+- chore: update Go to 1.27.5 and github.com/bborbe/errors to v1.7.2
+
 ## v1.5.13
 
 - chore: update github.com/onsi/ginkgo/v2 to v2.35.0

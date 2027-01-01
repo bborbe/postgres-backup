@@ -9,6 +9,18 @@ Please choose versions by [Semantic Versioning](http://semver.org/).
 * PATCH version when you make backwards-compatible bug fixes.
 
 
+## v1.7.5
+
+- chore: update go module dependencies
+
+## v1.7.4
+
+- chore: update go module dependencies
+
+## v1.7.3
+
+- chore: update Go to 1.27.5
+
 ## v1.7.2
 
 - chore: update github.com/onsi/ginkgo/v2 to v2.35.0
