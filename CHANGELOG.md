@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## Unreleased
+## 2.2.4
 
 - chore: update github.com/bborbe/cron to v1.9.15, github.com/bborbe/errors to v1.7.5, github.com/bborbe/lock to v1.1.2, github.com/bborbe/run to v1.13.3, github.com/bborbe/time to v1.27.33, github.com/onsi/gomega to v1.45.0
 
